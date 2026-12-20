@@ -23,26 +23,26 @@ repos:
       - id: detect-private-key
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.9
+    rev: 0.14.0
     hooks:
       - id: uv-lock
       - id: uv-sync
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.8
     hooks:
       - id: ruff-format
       - id: ruff-check
         args: [--fix]
 
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: v0.0.105
+    rev: v1.5.0
     hooks:
       - id: ty
         args: [--locked]
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.1
+    rev: v0.25.0
     hooks:
       - id: markdownlint-cli2
 
