@@ -3,25 +3,25 @@ name = "boilerplate"
 version = "0.1.0"
 description = ""
 readme = "README.md"
-requires-python = ">=3.15.2"
+requires-python = ">=3.15.3"
 dependencies = []
 
 [dependency-groups]
 dev = [
   "nodejs-wheel-binaries>=24.19.0",
-  "prek>=0.5.11",
+  "prek>=0.6.2",
   "pyright>=1.1.414",
   "pytest>=9.2.0",
-  "ruff>=0.17.5",
+  "ruff>=0.17.8",
   "taplo>=0.9.3",
-  "ty>=0.0.105",
+  "ty>=1.5.0",
 ]
 
 [project.scripts]
 dev = "src:main"
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
+requires = ["uv_build>=0.14.0,<0.14.1"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
